@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+.vscode/
+*.db
+!finance.db
+# Include the db if you want sample data to be part of the repo, 
+# otherwise developers can run init_db.py. 
+# For this assessment, I'll allow finance.db so they see your work immediately.
